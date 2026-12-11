@@ -41,10 +41,9 @@ footer{padding:0 24px 18px;color:var(--gris)}
 <aside><input id="rech" type="search" placeholder="Chercher un mot : prix, photo, réservation" aria-label="Chercher dans le guide"><div id="liste"></div></aside>
 <main>
 <div id="vide"><b>Bienvenue dans votre guide.</b><br>Écrivez un mot dans la case de recherche, ou ouvrez une page de la liste, puis cliquez sur une question. Chaque réponse se lit écran par écran.</div>
-<div id="vue"><h1 id="titre"></h1><img id="img" alt=""><div class="nav"><button class="sec" id="prec">Écran précédent</button><span id="pos"></span><button id="suiv">Écran suivant</button><button class="sec" id="liste-retour">Retour à la liste</button></div></div>
+<div id="vue"><h1 id="titre"></h1><div class="nav"><button class="sec" id="prec">Écran précédent</button><span id="pos"></span><button id="suiv">Écran suivant</button><button class="sec" id="liste-retour">Retour à la liste</button></div><img id="img" alt=""></div>
 </main>
 </div>
-<footer>Ce guide est toujours la dernière version. Une question reste sans réponse ? Écrivez-nous à <a href="mailto:contact@obt-agency.fr">contact@obt-agency.fr</a>.</footer>
 <script>
 const SECTIONS = [{"key": "plateforme", "label": "Booking", "guides": [{"code": "BK2", "title": "Trouver le lien de votre calendrier Booking", "slides": 7}, {"code": "BK3", "title": "Coller le lien de l'application dans Booking", "slides": 7}, {"code": "BK4", "title": "Vérifier que ça marche", "slides": 3}]}];
 const norm = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
